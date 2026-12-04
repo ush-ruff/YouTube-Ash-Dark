@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/Youtube-Ash-Dark
 @updateURL      https://github.com/ush-ruff/Youtube-Ash-Dark/raw/main/youtube.user.css
-@version        2.68.7
+@version        2.68.8
 @description    Various darkmode fixes and layout styles for YouTube.
 @author         ushruff
 @preprocessor   stylus
@@ -205,7 +205,8 @@
     color: var(--cl-600);
   }
 
-  .ytBadgeShapeDefault.ytBadgeShapeModern[aria-label="new" i] {
+  .ytBadgeShapeDefault.ytBadgeShapeModern[aria-label="new" i],
+  .ytBadgeShapePromoted.ytBadgeShapeModern {
     padding-inline: 4px;
     background-color: var(--bg-440);
     color: var(--cl-600);
