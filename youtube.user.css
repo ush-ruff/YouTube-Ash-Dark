@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/Youtube-Ash-Dark
 @updateURL      https://github.com/ush-ruff/Youtube-Ash-Dark/raw/main/youtube.user.css
-@version        2.68.8
+@version        2.68.9
 @description    Various darkmode fixes and layout styles for YouTube.
 @author         ushruff
 @preprocessor   stylus
@@ -2275,6 +2275,10 @@
     ytd-live-chat-frame[rounded-container], 
     ytd-live-chat-frame[rounded-container] #show-hide-button.ytd-live-chat-frame ytd-toggle-button-renderer.ytd-live-chat-frame,
 
+    /* --- Pause Comments --- */
+    #pause-composer.ytd-comment-pause-composer-renderer,
+    
+
     /* --- YouTube Shorts --- */
     ytd-shorts[enable-anchored-panel] .anchored-panel.ytd-shorts,
     ytd-shorts[enable-anchored-panel] .anchored-panel.ytd-shorts ytd-engagement-panel-section-list-renderer,
@@ -2312,6 +2316,7 @@
     }
     
     .count-text.ytd-comments-header-renderer {
+      font-family: "Roboto", sans-serif;
       font-size: 1.7rem;
       font-weight: 500;
     }
