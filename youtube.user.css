@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/Youtube-Ash-Dark
 @updateURL      https://github.com/ush-ruff/Youtube-Ash-Dark/raw/main/youtube.user.css
-@version        2.68.9
+@version        2.69.0
 @description    Various darkmode fixes and layout styles for YouTube.
 @author         ushruff
 @preprocessor   stylus
@@ -973,6 +973,36 @@
   ytd-guide-renderer[guide-refresh] #sections.ytd-guide-renderer > ytd-guide-section-renderer.ytd-guide-renderer:not(:first-child),
   ytd-guide-renderer[guide-refresh] #sections.ytd-guide-renderer > ytd-guide-subscriptions-section-renderer.ytd-guide-renderer {
     padding-inline: 0;
+  }
+
+
+  /* ----- Sidebar - Remove guidelines & fix hover ----- */
+  @css {
+    #guide-renderer[fox-layout] #items {
+      * {
+        scale: 1 !important;
+      }
+      
+      #interaction-layers {
+        display: none !important;
+      }
+      
+      ytd-guide-entry-renderer[line-end-style="none"] {
+        order: unset;
+      }
+      
+      ytd-guide-collapsible-section-entry-renderer #section-items-wrapper #section-items {
+        margin: unset;
+        
+        &::before {
+          content: unset;
+        }
+      }
+      
+      ytd-guide-entry-renderer[brand-style][hover-grow]:not([active]):hover {
+        background-color: var(--bg-500);
+      }
+    }
   }
 
 
