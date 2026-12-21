@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/Youtube-Ash-Dark
 @updateURL      https://github.com/ush-ruff/Youtube-Ash-Dark/raw/main/youtube.user.css
-@version        2.69.1
+@version        2.69.2
 @description    Various darkmode fixes and layout styles for YouTube.
 @author         ushruff
 @preprocessor   stylus
@@ -2409,6 +2409,11 @@
   /* --- Channel Page - "View full playlist" in Thumbnail Details --- */
   .ytd-page-manager[page-subtype="channels"] .yt-lockup-metadata-view-model__metadata .yt-content-metadata-view-model__metadata-row:nth-child(2) a {
     text-transform: uppercase;
+  }
+
+  /* --- Thumbnail Details - Title --- */
+  .ytLockupMetadataViewModelCompact.ytLockupMetadataViewModelTitleMaxLines3 .ytLockupMetadataViewModelTitle {
+    font-size: 1.4rem;
   }
 
   /* --- Thumbnail Details - Mixes --- */
