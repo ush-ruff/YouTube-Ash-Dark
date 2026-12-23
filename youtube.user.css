@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/Youtube-Ash-Dark
 @updateURL      https://github.com/ush-ruff/Youtube-Ash-Dark/raw/main/youtube.user.css
-@version        2.69.2
+@version        2.69.3
 @description    Various darkmode fixes and layout styles for YouTube.
 @author         ushruff
 @preprocessor   stylus
@@ -2471,6 +2471,11 @@
   .anchored-panel.ytd-shorts #header.ytd-engagement-panel-title-header-renderer #contextual-info.ytd-engagement-panel-title-header-renderer {
     font-size: 1.4rem;
   }
+
+  /* --- Player - Video Title in Fullscreen --- */
+  .ytp-overlays-container .ytp-fullscreen-metadata .ytPlayerOverlayVideoDetailsRendererTitle {
+    font-family: "Roboto", sans-serif;
+  }
 }
 
 @-moz-document domain("youtube.com") {
@@ -4780,6 +4785,9 @@ if (hideGames) {
     /* Verified User Tick */
     "M12 1C5.925 1 1 5.925 1 12s4.925 11 11 11 11-4.925 11-11S18.075 1 12 1Zm5.707 7.293a1 1 0 010 1.414L10 17.414l-3.707-3.707a1 1 0 111.414-1.414L10 14.586l6.293-6.293a1 1 0 011.414 0Z": "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z",
     "M9.896 2.896 4.25 8.543 2.103 6.396l-.078-.064a.5.5 0 00-.629.771L4.25 9.957l6.354-6.354a.5.5 0 10-.708-.707Z": "M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z",
+    
+    /* AI Chat */
+    "M12 2c.39 0 .71.303.763.69a10.001 10.001 0 008.547 8.533c.386.052.69.372.69.762s-.304.71-.69.763a10 10 0 00-8.551 8.565A.78.78 0 0112 22a.78.78 0 01-.759-.688 10.002 10.002 0 00-8.552-8.565.784.784 0 01-.689-.763c0-.39.303-.709.69-.761a10.002 10.002 0 008.547-8.534A.784.784 0 0112 2Z": "M16.725 8.35zm-.7.7-3.5-7.7-3.5 7.7-7.7 3.5 7.7 3.5 3.5 7.7 3.5-7.7 7.7-3.5-7.7-3.5z",
 
   }
 
