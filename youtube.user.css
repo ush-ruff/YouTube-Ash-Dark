@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/Youtube-Ash-Dark
 @updateURL      https://github.com/ush-ruff/Youtube-Ash-Dark/raw/main/youtube.user.css
-@version        2.70.0
+@version        2.71.0
 @description    Various darkmode fixes and layout styles for YouTube.
 @author         ushruff
 @preprocessor   stylus
@@ -1679,6 +1679,22 @@
   #page-header yt-flexible-actions-view-model {
     align-items: center;
     margin-block: unset;
+  }
+
+  /* Fix subscriber and videos count text */
+  #page-header .ytPageHeaderViewModelContentMetadata .ytContentMetadataViewModelLeadingIcon + .ytContentMetadataViewModelMetadataText {
+    font-weight: 500 !important;
+    text-transform: lowercase;
+    color: var(--cl-400) !important;
+
+    &::after {
+      content: " videos";
+    }
+
+    .ytAttributedStringInlineBlockMod::before {
+      content: "subscribers";
+      margin-inline: -0.5rem 1rem;
+    }
   }
 
 
