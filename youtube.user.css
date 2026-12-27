@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/Youtube-Ash-Dark
 @updateURL      https://github.com/ush-ruff/Youtube-Ash-Dark/raw/main/youtube.user.css
-@version        2.71.0
+@version        2.71.1
 @description    Various darkmode fixes and layout styles for YouTube.
 @author         ushruff
 @preprocessor   stylus
@@ -2199,6 +2199,7 @@
     ytd-mini-guide-entry-renderer,
     #endpoint.yt-simple-endpoint.ytd-guide-entry-renderer:is(:hover, :focus),
     ytd-mini-guide-entry-renderer[guide-refresh],
+    #expandable-items tp-yt-paper-item.ytd-guide-entry-renderer,
 
     /* --- Settings Page --- */
     ytd-settings-sidebar-renderer[guide-refresh] ytd-compact-link-renderer.ytd-settings-sidebar-renderer,
