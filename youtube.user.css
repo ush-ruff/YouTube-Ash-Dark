@@ -3,7 +3,7 @@
 @namespace      github.com/ush-ruff
 @homepageURL    https://github.com/ush-ruff/Youtube-Ash-Dark
 @updateURL      https://github.com/ush-ruff/Youtube-Ash-Dark/raw/main/youtube.user.css
-@version        2.71.1
+@version        2.72.0
 @description    Various darkmode fixes and layout styles for YouTube.
 @author         ushruff
 @preprocessor   stylus
@@ -830,6 +830,18 @@
 
   #container.ytd-search .ytLockupViewModelHorizontal .ytLockupViewModelContentImage {
     max-width: 300px !important;
+  }
+
+
+  /* --- Search Results - Channel Card & Scroller --- */
+  .ytOfficialCardViewModelHost {
+    background-color: var(--bg-300);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: var(--br);
+  }
+
+  [page-subtype="search"] yt-horizontal-list-renderer {
+    max-width: unset;
   }
 
 
@@ -2417,6 +2429,10 @@
   ytd-rich-shelf-renderer[modern-typography] #title.ytd-rich-shelf-renderer {
     font-size: 1.8rem;
     font-weight: 500;
+  }
+
+  #content #title {
+    font-family: "Roboto", sans-serif;
   }
 
   /* --- Channel Page - Banner - Channel Name --- */
